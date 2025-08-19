@@ -60,6 +60,10 @@ When using or building upon this device/work in an academic publication, please 
 
 Jasmine Lu, Pedro Lopes. 2022. Integrating Living Organisms in Devices to Implement Care-based Interactions. In Proceedings of ACM Symposium on User Interface Software and Technology 2022 (UIST’2022). Association for Computing Machinery, New York, NY, USA. https://doi.org/10.1145/3526113.3545629
 
+## Certification
+This project has a [Open Source Hardware Association Certification](https://certification.oshwa.org/us002764.html).
+
+
 ## Contact
 For questions or if something is wrong with this repository, contact jasminelu@uchicago.edu
 
